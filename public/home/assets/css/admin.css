@@ -1,0 +1,981 @@
+/* General Styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.admin-dashboard {
+    display: flex;
+    height: 100vh;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 300px;
+    background-color: #fff;
+   color: #0e0f0f;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+    height: 150vh;
+}
+.user-info .noti-icon i:hover{
+    color: #d6767f;
+
+}
+.user-info .noti-icon {
+    display: inline-block;
+    position: relative;
+    margin-left: 20px;
+    font-size: 23px;
+    color: #333;
+    text-decoration: none;
+}
+
+.user-info .noti-icon i {
+    color: #e84361; /* Set icon color */
+}
+
+.sidebar .logo h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    color: #e06b92;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+}
+
+.sidebar ul li {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    color: #0e0f0f;
+    text-decoration: none;
+    font-size: 17px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: background 0.3s;
+}
+
+.sidebar ul li a:hover {
+    background-color: #e91e63;
+}
+
+.sidebar ul li a i {
+    margin-right: 10px;
+}
+
+/* Content Area Styles */
+.content {
+    margin-left: 10px;
+   
+    box-sizing: border-box;
+    
+}
+
+/* Topbar Styles */
+.topbar {
+    width: 940px;
+    background-color: #424040;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    margin-top: 10px;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+
+}
+
+.search-bar .search-input {
+    padding: 8px;
+    border: none;
+    border-radius: 5px 0 0 5px;
+    width: 250px;
+    outline: none;
+}
+
+.search-bar .search-btn {
+    padding: 8px 15px;
+    background-color: #e91e63;
+    color: #ecf0f1;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.search-bar .search-btn:hover {
+    background-color: #5ac270;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+}
+
+.logo .user-img {
+    width: 90px;
+    height: 50px;
+    
+    margin-right: 10px;
+    object-fit: cover;
+}
+.logo{
+    display: flex;
+    margin-bottom: 40px;
+}
+
+.user-info .user-name {
+    font-size: 18px;
+    font-weight: bold;
+    color: #e06b92;
+}
+/*for jobs*/
+/* General Page Styles */
+.all-jobs-page {
+    padding: 10px;
+    margin-top: 15px;
+}
+
+.page-header {
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.page-header h1 {
+    font-size: 24px;
+    color: #2c3e50;
+}
+
+.page-header .btn-primary {
+    background-color: #3498db;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.page-header .btn-primary:hover {
+    background-color: #2980b9;
+}
+
+/* Card Layout Styles */
+.job-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+   
+}
+
+.job-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    transition: box-shadow 0.3s;
+}
+
+.job-card:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.job-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.job-card-header h2 {
+    font-size: 20px;
+    color: #2c3e50;
+    margin: 0;
+}
+
+.job-card-header .status1 {
+    padding: 5px 5px;
+    border-radius: 20px;
+    color: #fff;
+    font-size: 10px;
+}
+
+.status1.active {
+    background-color: #27ae60;
+}
+
+.status1.inactive {
+    background-color: #bc6055;
+}
+.status1.banned {
+    background-color: #ea4634;
+}
+
+.job-card-body {
+    margin-bottom: 15px;
+}
+
+.job-card-body p {
+    margin: 5px 0;
+    color: #555;
+    font-size: 15px;
+}
+
+.job-card-footer {
+    display: flex;
+   justify-content: center;
+   gap: 20px;
+}
+
+.job-card-footer .btn-view {
+    padding: 5px 15px;
+    border-radius: 3px;
+    font-size: 14px;
+    text-decoration: none;
+    color: #fff;
+    background-color: #2980b9;
+}
+
+.job-card-footer .btn-de {
+    padding: 5px 15px;
+    border-radius: 3px;
+    font-size: 14px;
+    text-decoration: none;
+    color: #fff;
+    background-color: #c0392b;
+    cursor: pointer;
+    border: none;
+}
+.job-card-footer .btn-view:hover {
+    opacity: 0.8;
+}
+
+.job-card-footer .btn-de:hover {
+    opacity: 0.8;
+    background-color: #c83f3f;
+}
+
+/*for detail*/
+.job-detail-page {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.detail.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.detail.header h1 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #333;
+}
+
+.status1 {
+    font-size: 16px;
+    font-weight: bold;
+    padding: 8px 16px;
+    background-color: #4CAF50;
+    color: #fff;
+    border-radius: 5px;
+}
+
+.status1.inactive {
+    background-color: #f44336;
+}
+
+.ad-details {
+    margin-bottom: 30px;
+}
+
+.ad-details p {
+    font-size: 16px;
+    line-height: 3;
+    color: #555;
+    margin: 10px 0;
+}
+
+.ad-details strong {
+    font-weight: bold;
+    color: #333;
+}
+
+
+
+.btn-ban {
+    padding: 10px 20px;
+    background-color: #f44336;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+    margin-left: 45%;
+}
+
+.btn-ban:hover {
+    background-color: #d32f2f;
+}
+.users-list-page {
+    margin: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.page-header {
+    margin-bottom: 20px;
+}
+
+.page-header h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+}
+
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.users-table table {
+    width: 100%;
+    border: 1px solid #ddd;
+}
+
+.users-table table th, .users-table table td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.users-table table th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+    color: #333;
+}
+
+.users-table table td img.profile-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.users-table table tr:hover {
+    background-color: #f9f9f9;
+}
+
+.action-btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+
+
+.delete-btn {
+    background-color: #c0392b;
+    cursor: pointer;
+    border: none;
+    color: white;
+    margin-left: 10px;
+}
+
+.delete-btn:hover {
+    opacity: 0.8;
+    background-color: #c83f3f;
+}
+
+/*for setting*/
+
+.settings-page {
+    padding: 20px;
+    background-color: #f4f6f9;
+    min-height: 100vh; /* Full page height */
+}
+
+.page-header h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.settings-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 0 auto; /* Center the container */
+}
+
+.setting-section {
+    margin-bottom: 40px;
+}
+
+.setting-section h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #314253;
+    border-bottom: 2px solid #34516d;
+    padding-bottom: 10px;
+}
+
+.s-form-group {
+    margin-bottom: 20px;
+}
+
+.s-form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.s-form-group input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.s-form-group input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.button-up .up{
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.button-up .up:hover {
+    background-color: #1b4674;
+}
+
+/*for add*/
+.add-account-page {
+    width: 100%;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.page-header h1 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+}
+
+.acc-form-container {
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+}
+
+.acc-form-group {
+    margin-bottom: 15px;
+}
+
+.acc-form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.acc-form-group input{
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+.acc-form-group input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+.acc-form-group input::placeholder {
+    color: #aaa;
+}
+
+.admin-add .btn-acc {
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+    width: 100%;
+}
+
+.admin-add .btn-acc:hover {
+    background-color: #0056b3;
+}
+/*admin noti*/
+.admin-noti{
+    padding: 20px;
+}
+
+.notipage-header h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.adminnoti-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.adminnoti-item {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.adminnoti-item h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.adminnoti-item span {
+    font-size: 14px;
+    color: #777;
+}
+
+.notimessage-date {
+    font-size: 14px;
+    color: #999;
+    margin-bottom: 10px;
+}
+
+.notimessage-content p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+
+
+.noti-actions .delete-btn {
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+}
+
+.noti-actions .delete-btn {
+    background-color: #dc3545;
+}
+
+/*for dashboard*/
+.admin-container {
+    max-width: fit-content;
+    margin: 0 auto;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.dashcol {
+    flex: 1;
+    margin: 15px;
+}
+
+.dashcard {
+    position: relative;
+    background-color: #333;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease-in-out;
+}
+
+.dashcard-hover:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.dashcard-body h4 {
+    font-size: 18px;
+    color: whitesmoke;
+    margin-top: 5px;
+}
+
+.dashcard-body h3 {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* Individual Card Colors */
+.jobseekers-card {
+    background-color: #326458;
+    width: 190px;
+    height: 160px;
+}
+
+.employers-card {
+    background-color: #465869;
+    width: 190px;
+    height: 160px;
+}
+
+.jobposts-card {
+    background-color: #71425c;
+    width: 190px;
+    height: 160px;
+}
+
+.messages-card {
+    background-color: #70424a;
+    width: 190px;
+    height: 160px;
+}
+
+/* Hover Effect Colors */
+.jobseekers-card:hover {
+    background-color: #437469;
+}
+
+.employers-card:hover {
+    background-color: #586c7e;
+}
+
+.jobposts-card:hover {
+    background-color: #82516c;
+}
+
+.messages-card:hover {
+    background-color: #815059;
+}
+
+
+
+
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+    .dashcol {
+        flex: 0 0 100%;
+    }
+}
+/* Responsive Styles */
+@media (max-width: 1024px) {
+    .sidebar {
+        width: 250px;
+    }
+
+    .topbar {
+        width: calc(100% - 260px);
+    }
+
+    .search-bar .search-input {
+        width: 200px;
+    }
+
+    .sidebar ul li a {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 200px;
+    }
+
+    .topbar {
+        width: calc(100% - 210px);
+    }
+
+    .search-bar .search-input {
+        width: 150px;
+    }
+
+    .sidebar ul li a {
+        font-size: 15px;
+        padding: 15px;
+    }
+
+    .logo img {
+        width: 60px; /* Adjust logo size for smaller screens */
+        height: 40px;
+    }
+}
+
+@media (max-width: 600px) {
+    .admin-dashboard {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+    }
+
+    .topbar {
+        width: 100%;
+    }
+
+    .search-bar .search-input {
+        width: 120px;
+    }
+
+    .sidebar ul li a {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .user-info .user-name {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .sidebar ul li a {
+        font-size: 13px;
+        padding: 10px;
+    }
+
+    .search-bar .search-input {
+        width: 100px;
+    }
+
+    .search-bar .search-btn {
+        padding: 6px 12px;
+    }
+
+    .user-info .user-name {
+        font-size: 14px;
+    }
+
+    .noti-icon {
+        font-size: 18px;
+    }
+}
+@media (max-width: 1024px) {
+    .job-cards {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Adjust grid layout */
+    }
+
+    .job-card-header h2 {
+        font-size: 18px; /* Reduce title font size */
+    }
+
+    .job-card-body p {
+        font-size: 14px; /* Adjust font size for smaller screens */
+    }
+
+    .job-card-footer .btn-view, 
+    .job-card-footer .btn-de {
+        padding: 5px 10px; /* Reduce button padding */
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 768px) {
+    .job-cards {
+        grid-template-columns: 1fr; /* Stack cards vertically */
+        gap: 15px;
+    }
+
+    .job-card-header h2 {
+        font-size: 16px; /* Further reduce title font size */
+    }
+
+    .job-card-body p {
+        font-size: 13px; /* Further adjust font size */
+    }
+
+    .job-card-footer {
+        flex-direction: column; /* Stack buttons vertically */
+        gap: 10px;
+    }
+
+    .job-card-footer .btn-view, 
+    .job-card-footer .btn-de {
+        width: 100%; /* Make buttons full width */
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-header h1 {
+        font-size: 20px; /* Reduce header font size */
+    }
+
+    .job-card-header h2 {
+        font-size: 14px; /* Reduce job title font size */
+    }
+
+    .job-card-body p {
+        font-size: 12px; /* Further reduce text size */
+    }
+
+    .job-card-footer .btn-view, 
+    .job-card-footer .btn-de {
+        padding: 5px 8px; /* Further reduce button padding */
+        font-size: 11px;
+    }
+
+    .job-cards {
+        gap: 10px; /* Reduce gap between cards */
+    }
+}
+
+@media (max-width: 1024px) {
+    .users-table table th, .users-table table td {
+        padding: 10px; /* Reduce padding */
+        font-size: 14px; /* Adjust font size */
+    }
+
+    .users-table table td img.profile-pic {
+        width: 35px; /* Reduce image size */
+        height: 35px;
+    }
+
+    .action-btn {
+        font-size: 13px; /* Adjust button font size */
+        padding: 5px 10px; /* Reduce button padding */
+    }
+
+    .delete-btn {
+        font-size: 13px; /* Adjust delete button font size */
+    }
+}
+
+@media (max-width: 768px) {
+    .users-table table th, .users-table table td {
+        padding: 8px; /* Further reduce padding */
+        font-size: 12px; /* Further adjust font size */
+    }
+
+    .users-table table td img.profile-pic {
+        width: 30px; /* Reduce image size */
+        height: 30px;
+    }
+
+    .action-btn, .delete-btn {
+        font-size: 12px; /* Further adjust button font size */
+        padding: 5px 8px; /* Reduce button padding */
+    }
+
+    .users-table {
+        margin: 10px 0; /* Reduce margin */
+    }
+}
+
+@media (max-width: 480px) {
+    .users-table {
+        overflow-x: auto; /* Enable horizontal scrolling */
+        margin: 5px 0;
+    }
+
+    .users-table table th, .users-table table td {
+        padding: 6px; /* Further reduce padding */
+        font-size: 11px; /* Further adjust font size */
+    }
+
+    .users-table table td img.profile-pic {
+        width: 25px; /* Further reduce image size */
+        height: 25px;
+    }
+
+    .action-btn, .delete-btn {
+        padding: 4px 6px; /* Further reduce button padding */
+        font-size: 11px; /* Further adjust button font size */
+    }
+
+    .users-table table th {
+        font-size: 12px; /* Adjust header font size */
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 200px;
+    }
+    .content {
+        margin-left: 200px;
+        width: calc(100% - 200px);
+    }
+    .card-container {
+        flex-direction: column;
+    }
+}
+
